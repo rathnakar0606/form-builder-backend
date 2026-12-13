@@ -1,2 +1,3 @@
 name = "Rathnakar"
-print("Hello" ,name)
+age = 33
+print("Hello", name, "You are", age, "years old.")
